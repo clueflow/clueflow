@@ -26,6 +26,11 @@
   </a>
 </p>
 
+## News
+
+- **[2026.12.17]** 🎉 ClueFlow has been accepted to **ICLR 2027**!
+- **[2026.10.20]** 📄 Our [paper](https://arxiv.org/abs/2610.25980) is now available on arXiv.
+
 ## Overview
 
 **ClueFlow** is a stateful search agent harness that provides a unified research-state interface for **long-horizon inference, trajectory generation, and post-training**.
@@ -56,7 +61,10 @@ These attributed transitions provide a shared foundation for **SFT data construc
 
 ## Release Status
 
-The ClueFlow paper is available on [arXiv](https://arxiv.org/abs/2610.25980). The source code and additional research artifacts will be released soon. Please stay tuned for updates.
+- [x] [Paper](https://arxiv.org/abs/2610.25980)
+- [ ] Source Code
+- [ ] [Model Checkpoint](https://huggingface.co/wangyicheng992/ClueFlow-35B)
+- [ ] [SFT Dataset](https://huggingface.co/datasets/wangyicheng992/ClueFlow-SFT)
 
 ## Citation
 
